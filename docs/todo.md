@@ -8,6 +8,12 @@
 - [ ] Show a table of contents (chapters and sections), each linking to christmind.info
 - [ ] christmind.info addresses: Text/Manual live under https://christmind.info/room/acim/read/oe/en/ (e.g. `manual/intro`, `manual/chap01`)
 
+### Add three poems to Other Voices
+*Steven's idea, 13 December 2026. He has the texts in other chats and will paste them in; don't write them from memory.*
+- [ ] Louise Hay — "Deep at the Center of My Being"
+- [ ] Magnolia Pearl — a piece Steven will paste
+- [ ] Rumi — a poem Steven will paste
+
 ### Export My Notes
 *Suggested 8 October 2026. Notes written with "Edit Notes" (and stars) live only in the browser's local storage on one device.*
 - [x] Add an "Export my notes" button that saves edited notes and stars to a file Steven can keep (live 8 Oct 2026, Workbook Library)
